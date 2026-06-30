@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Berry Rush – Zero Rush</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-left">
+    <a href="index.html">← Back</a>
+  </div>
+  <div class="nav-center">ZERO RUSH</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero berry">
+
+  <!-- ABSTRACT BLOB -->
+  <div class="abstract-blob berry-blob"></div>
+
+  <div class="hero-text">
+    <span class="kicker">ZERO-SUGAR MOCKTAIL</span>
+    <h1>BERRY RUSH</h1>
+    <div class="price">₹199 / can</div>
+    <p>Juicy. Bold. Unapologetically fruity.</p>
+
+    <!-- QUANTITY -->
+    <div class="quantity-box">
+      <label>Quantity</label>
+      <div class="qty-controls">
+        <button type="button" onclick="changeQty(-1)">−</button>
+        <span id="qty">1</span>
+        <button type="button" onclick="changeQty(1)">+</button>
+      </div>
+    </div>
+
+    <div class="hero-buttons">
+      <button
+        class="btn primary"
+        onclick="addToCart(
+          'Berry Rush',
+          199,
+          'assets/images/cans/berry-rush.png',
+          this
+        )">
+        Add to Cart
+      </button>
+
+      <a
+        href="checkout.html"
+        class="btn outline"
+        onclick="addToCart(
+          'Berry Rush',
+          199,
+          'assets/images/cans/berry-rush.png',
+          this
+        )">
+        Buy Now
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <img src="assets/images/cans/berry-rush.png" alt="Berry Rush Can">
+  </div>
+</section>
+
+<!-- POUR SECTION -->
+<section class="pour-section berry">
+
+  <!-- ABSTRACT BLOB -->
+  <div class="abstract-blob berry-blob"></div>
+
+  <div class="pour-visual">
+    <img src="assets/images/pours/berry-rush-pour.png" alt="Berry Rush Pour">
+  </div>
+
+  <div class="pour-text">
+    <h2>Pour the berries.<br>Feel the Rush.</h2>
+    <p>
+      A vibrant berry blend crafted to taste like a real mocktail —
+      bold, juicy, and refreshing without the sugar crash.
+    </p>
+  </div>
+</section>
+
+<!-- WHY YOU’LL LOVE IT -->
+<section class="flavour-section">
+  <h2 class="section-title">Why You’ll Love It</h2>
+
+  <div class="flavour-scroll">
+    <div class="flavour-card berry">
+      <h3>Zero Sugar</h3>
+      <p>All the flavour, none of the crash.</p>
+    </div>
+
+    <div class="flavour-card berry">
+      <h3>Vegan</h3>
+      <p>100% plant-based ingredients.</p>
+    </div>
+
+    <div class="flavour-card berry">
+      <h3>Low Cal</h3>
+      <p>Light, refreshing, and guilt-free.</p>
+    </div>
+
+    <div class="flavour-card berry">
+      <h3>Real Berry Extracts</h3>
+      <p>Made with real berry flavours.</p>
+    </div>
+  </div>
+</section>
+
+<!-- INGREDIENT STRIP -->
+<section class="ingredients-strip">
+  <div class="ingredient">🚫 Zero Sugar</div>
+  <div class="ingredient">🌱 Vegan</div>
+  <div class="ingredient">⚡ Low Cal</div>
+  <div class="ingredient">🧪 Non-GMO</div>
+</section>
+
+<!-- YOU MAY ALSO LIKE -->
+<section class="flavour-section">
+  <h2 class="section-title">You may also like</h2>
+
+  <div class="flavour-scroll">
+    <div class="flavour-card mango">
+      <img src="assets/images/cans/mango.png">
+      <h3>Mango Zest</h3>
+      <a href="mango.html" class="btn dark">View</a>
+    </div>
+
+    <div class="flavour-card citrus">
+      <img src="assets/images/cans/citrus-pop.png">
+      <h3>Citrus Pop</h3>
+      <a href="citrus.html" class="btn dark">View</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-col">
+    <h4>Zero Rush</h4>
+    <p>Mocktails, reimagined.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

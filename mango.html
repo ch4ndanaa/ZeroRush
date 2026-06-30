@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mango Zest – Zero Rush</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-left">
+    <a href="index.html">← Back</a>
+  </div>
+  <div class="nav-center">ZERO RUSH</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero mango">
+
+  <!-- ABSTRACT BLOB -->
+  <div class="abstract-blob mango-blob"></div>
+
+  <div class="hero-text">
+    <span class="kicker">ZERO-SUGAR MOCKTAIL</span>
+    <h1>MANGO ZEST</h1>
+    <div class="price">₹199 / can</div>
+    <p>Tropical. Bright. Sunny.</p>
+
+    <!-- QUANTITY -->
+    <div class="quantity-box">
+      <label>Quantity</label>
+      <div class="qty-controls">
+        <button type="button" onclick="changeQty(-1)">−</button>
+        <span id="qty">1</span>
+        <button type="button" onclick="changeQty(1)">+</button>
+      </div>
+    </div>
+
+    <div class="hero-buttons">
+      <button
+        class="btn primary"
+        onclick="addToCart(
+          'Mango Zest',
+          199,
+          'assets/images/cans/mango.png',
+          this
+        )">
+        Add to Cart
+      </button>
+
+      <a
+        href="checkout.html"
+        class="btn outline"
+        onclick="addToCart(
+          'Mango Zest',
+          199,
+          'assets/images/cans/mango.png',
+          this
+        )">
+        Buy Now
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <img src="assets/images/cans/mango.png" alt="Mango Zest Can">
+  </div>
+</section>
+
+<!-- POUR SECTION -->
+<section class="pour-section mango">
+
+  <!-- ABSTRACT BLOB -->
+  <div class="abstract-blob mango-blob"></div>
+
+  <div class="pour-visual">
+    <img src="assets/images/pours/mango-pour.png" alt="Mango Zest Pour">
+  </div>
+
+  <div class="pour-text">
+    <h2>Pure mango.<br>Pure sunshine.</h2>
+    <p>
+      A tropical mango mocktail bursting with brightness —
+      bold, juicy, and refreshing without the sugar.
+    </p>
+  </div>
+</section>
+
+<!-- INGREDIENTS -->
+<section class="ingredients-strip">
+  <div class="ingredient">🚫 Zero Sugar</div>
+  <div class="ingredient">🌱 Vegan</div>
+  <div class="ingredient">🥭 Real Mango</div>
+  <div class="ingredient">⚡ Low Cal</div>
+</section>
+
+<!-- YOU MAY ALSO LIKE -->
+<section class="flavour-section">
+  <h2 class="section-title">You may also like</h2>
+
+  <div class="flavour-scroll">
+    <div class="flavour-card berry">
+      <img src="assets/images/cans/berry-rush.png">
+      <h3>Berry Rush</h3>
+      <a href="berry.html" class="btn dark">View</a>
+    </div>
+
+    <div class="flavour-card mango">
+      <img src="assets/images/cans/mango.png">
+      <h3>Mango Zest</h3>
+      <a href="mango.html" class="btn dark">View</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-col">
+    <h4>Zero Rush</h4>
+    <p>Mocktails, reimagined.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

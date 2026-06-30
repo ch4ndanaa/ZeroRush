@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Zero Rush – Mocktails Reimagined</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="home">
+
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-left">
+    <a href="#shop">Shop</a>
+    <a href="#about">Learn</a>
+    <a href="#subscribe">Subscribe</a>
+    <a href="#store">Find in Store</a>
+  </div>
+
+  <div class="nav-center">ZERO RUSH</div>
+
+  <div class="nav-right">
+    <span class="icon"></span>
+    <a href="cart.html" class="cart-icon">
+  🛒 <span id="cartCount">0</span>
+</a>
+
+   <div class="profile">
+  👤
+  <div class="profile-menu">
+  <a href="orders.html">My Orders</a>
+  <a href="profile.html">Profile</a>
+  <a href="#" onclick="logout()">Logout</a>
+</div>
+</div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero citrus" id="hero">
+  <div class="hero-text">
+    <span class="kicker">A ZERO-SUGAR MOCKTAIL</span>
+    <h1 id="heroTitle">ZERO RUSH</h1>
+    <p id="heroDesc">
+      Big flavor. Zero sugar.<br>Mocktails, reimagined.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#shop" class="btn primary">Get It Now</a>
+<a href="#shop" class="btn outline">View Flavors</a>
+
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <img id="heroImage" src="assets/images/cans/citrus-pop.png" alt="Hero Can">
+  </div>
+</section>
+
+<!-- POURING SECTION -->
+<section class="pour-section">
+  <div class="pour-visual">
+    <img src="assets/images/pours/citrus-pour.png" alt="Pouring">
+  </div>
+  <div class="pour-text">
+    <h2>Crack it. Pour it.<br>Feel the Rush.</h2>
+    <p>Crafted to taste like a real mocktail — without the sugar crash.</p>
+  </div>
+</section>
+
+<!-- ABOUT US -->
+<section id="about" class="about-us">
+  <div class="about-text">
+    <span class="kicker">ABOUT ZERO RUSH</span>
+    <h2>
+      Born from the idea<br>
+      that mocktails shouldn’t be boring.
+    </h2>
+    <p>
+      Zero Rush was created for people who love bold flavours
+      but don’t want the sugar crash that comes with it.
+    </p>
+    <p>
+      We wanted drinks that feel fun, look good,
+      and taste like real mocktails — not diet compromises.
+    </p>
+    <strong>This is refreshment, reimagined.</strong>
+  </div>
+
+  <div class="about-visual">
+    <img src="assets/images/pours/brand-pour.png" alt="Brand Pour">
+  </div>
+</section>
+
+<!-- FLAVOURS -->
+<section id="shop" class="flavour-section">
+  <h2 class="section-title">Our Flavours</h2>
+
+  <div class="flavour-scroll">
+    <div class="flavour-card citrus">
+      <img src="assets/images/cans/citrus-pop.png">
+      <h3>Citrus Pop</h3>
+      <p>Sharp • Sparkling • Refreshing</p>
+      <a href="citrus.html" class="btn dark">View Flavor</a>
+    </div>
+
+    <div class="flavour-card berry">
+      <img src="assets/images/cans/berry-rush.png">
+      <h3>Berry Rush</h3>
+      <p>Juicy • Bold • Fruity</p>
+      <a href="berry.html" class="btn dark">View Flavor</a>
+    </div>
+
+    <div class="flavour-card blood-orange">
+      <img src="assets/images/cans/blood-orange.png">
+      <h3>Blood Orange Breeze</h3>
+      <p>Deep • Citrusy • Smooth</p>
+      <a href="blood-orange.html" class="btn dark">View Flavor</a>
+    </div>
+
+    <div class="flavour-card cucumber">
+      <img src="assets/images/cans/cucumber-lime.png">
+      <h3>Cucumber Lime Chilli</h3>
+      <p>Fresh • Zesty • Spicy</p>
+      <a href="cucumber.html" class="btn dark">View Flavor</a>
+    </div>
+
+    <div class="flavour-card blackberry">
+      <img src="assets/images/cans/blackberry.png">
+      <h3>Blackberry Bliss</h3>
+      <p>Rich • Smooth • Indulgent</p>
+      <a href="blackberry.html" class="btn dark">View Flavor</a>
+    </div>
+
+    <div class="flavour-card mango">
+      <img src="assets/images/cans/mango.png">
+      <h3>Mango Zest</h3>
+      <p>Tropical • Bright • Sunny</p>
+      <a href="mango.html" class="btn dark">View Flavor</a>
+    </div>
+
+    <div class="flavour-card mint">
+      <img src="assets/images/cans/mint.png">
+      <h3>Tropical Mint</h3>
+      <p>Cool • Crisp • Refreshing</p>
+      <a href="mint.html" class="btn dark">View Flavor</a>
+    </div>
+
+    <div class="flavour-card rosemary">
+      <img src="assets/images/cans/rosemary.png">
+      <h3>Rosemary Grapefruit</h3>
+      <p>Herbal • Citrusy • Premium</p>
+      <a href="rosemary.html" class="btn dark">View Flavor</a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="subscribe" class="subscribe">
+  <h2>Never run out of the Rush.</h2>
+  <p>Subscribe & save on your favorite flavors.</p>
+  <div class="subscribe-box">
+    <input type="email" placeholder="Enter your email">
+    <button class="btn primary" onclick="subscribeUser(this)">Subscribe</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-col">
+    <h4>Shop</h4>
+    <p>All Flavors</p>
+    <p>Subscribe</p>
+  </div>
+
+  <div class="footer-col">
+    <h4>Learn</h4>
+    <p>Ingredients</p>
+    <p>Our Story</p>
+  </div>
+
+  <div class="footer-col">
+    <h4>Help</h4>
+    <p>FAQs</p>
+    <p>Contact</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+

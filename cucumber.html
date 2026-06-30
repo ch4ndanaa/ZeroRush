@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cucumber Lime Chilli – Zero Rush</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-left">
+    <a href="index.html">← Back</a>
+  </div>
+  <div class="nav-center">ZERO RUSH</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero green">
+
+  <!-- ABSTRACT BLOB -->
+  <div class="abstract-blob green-blob"></div>
+
+  <div class="hero-text">
+    <span class="kicker">ZERO-SUGAR MOCKTAIL</span>
+    <h1>CUCUMBER LIME CHILLI</h1>
+    <div class="price">₹199 / can</div>
+    <p>Fresh. Zesty. With a hint of heat.</p>
+
+    <!-- QUANTITY -->
+    <div class="quantity-box">
+      <label>Quantity</label>
+      <div class="qty-controls">
+        <button type="button" onclick="changeQty(-1)">−</button>
+        <span id="qty">1</span>
+        <button type="button" onclick="changeQty(1)">+</button>
+      </div>
+    </div>
+
+    <div class="hero-buttons">
+      <button
+        class="btn primary"
+        onclick="addToCart(
+          'Cucumber Lime Chilli',
+          199,
+          'assets/images/cans/cucumber-lime.png',
+          this
+        )">
+        Add to Cart
+      </button>
+
+      <a
+        href="checkout.html"
+        class="btn outline"
+        onclick="addToCart(
+          'Cucumber Lime Chilli',
+          199,
+          'assets/images/cans/cucumber-lime.png',
+          this
+        )">
+        Buy Now
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <img src="assets/images/cans/cucumber-lime.png" alt="Cucumber Lime Chilli Can">
+  </div>
+</section>
+
+<!-- POUR SECTION -->
+<section class="pour-section green">
+
+  <!-- ABSTRACT BLOB -->
+  <div class="abstract-blob green-blob"></div>
+
+  <div class="pour-visual">
+    <img src="assets/images/pours/cucumber-pour.png" alt="Cucumber Lime Chilli Pour">
+  </div>
+
+  <div class="pour-text">
+    <h2>Cool it down.<br>Turn up the kick.</h2>
+    <p>
+      A refreshing cucumber base with zesty lime
+      and a subtle chilli finish — bold, crisp, and clean.
+    </p>
+  </div>
+</section>
+
+<!-- INGREDIENTS -->
+<section class="ingredients-strip">
+  <div class="ingredient">🚫 Zero Sugar</div>
+  <div class="ingredient">🌱 Vegan</div>
+  <div class="ingredient">🌶 Light Heat</div>
+  <div class="ingredient">🥒 Real Cucumber</div>
+</section>
+
+<!-- YOU MAY ALSO LIKE -->
+<section class="flavour-section">
+  <h2 class="section-title">You may also like</h2>
+
+  <div class="flavour-scroll">
+    <div class="flavour-card berry">
+      <img src="assets/images/cans/berry-rush.png">
+      <h3>Berry Rush</h3>
+      <a href="berry.html" class="btn dark">View</a>
+    </div>
+
+    <div class="flavour-card mango">
+      <img src="assets/images/cans/mango.png">
+      <h3>Mango Zest</h3>
+      <a href="mango.html" class="btn dark">View</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-col">
+    <h4>Zero Rush</h4>
+    <p>Mocktails, reimagined.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

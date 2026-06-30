@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout – Zero Rush</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="checkout-page">
+
+<nav class="navbar">
+  <div class="nav-left"><a href="cart.html">← Back</a></div>
+  <div class="nav-center">ZERO RUSH</div>
+</nav>
+
+<section class="checkout-wrapper">
+
+  <div class="checkout-card">
+    <h1>Checkout</h1>
+
+    <!-- CUSTOMER DETAILS -->
+    <div class="checkout-section">
+      <label>Full Name</label>
+      <input type="text" placeholder="Your name">
+
+      <label>Phone Number</label>
+      <input type="tel" placeholder="10-digit mobile number">
+
+      <label>Delivery Address</label>
+      <textarea placeholder="Street, City, Pincode"></textarea>
+    </div>
+
+    <!-- PAYMENT -->
+    <div class="checkout-section">
+      <h3>Payment Method</h3>
+
+      <label class="radio">
+        <input type="radio" name="payment" checked>
+        Cash on Delivery
+      </label>
+
+      <label class="radio">
+        <input type="radio" name="payment">
+        UPI
+      </label>
+
+      <label class="radio">
+        <input type="radio" name="payment">
+        Credit / Debit Card
+      </label>
+    </div>
+
+    <button class="btn primary place-order">Place Order</button>
+  </div>
+
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,1222 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+  color: #111;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+}
+
+.navbar a {
+  margin-right: 22px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #111;
+}
+
+.nav-center {
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+  transition: background 1.2s ease-in-out;
+}
+
+.hero-text {
+  max-width: 520px;
+}
+
+.kicker {
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+  display: inline-block;
+}
+
+.hero-text h1 {
+  font-size: 76px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 36px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.hero-visual img {
+  width: 380px;
+  transition: opacity 0.6s ease;
+}
+
+/* HERO COLORS */
+.hero.citrus {
+  background: linear-gradient(135deg, #FFD84D, #FFCC00);
+}
+.hero.berry {
+  background: linear-gradient(135deg, #FF5DA2, #E94B8A);
+}
+.hero.orange {
+  background: linear-gradient(135deg, #FF8A4C, #FF5722);
+}
+.hero.green {
+  background: linear-gradient(135deg, #6BCF9B, #4CAF50);
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  padding: 14px 26px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #111;
+  color: #fff;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid #111;
+}
+
+.btn.dark {
+  background: #111;
+  color: #fff;
+}
+
+/* ================= POUR SECTION ================= */
+.pour-section {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 120px 8%;
+  background: linear-gradient(135deg, #FFE066, #FFB703);
+}
+
+.pour-visual img {
+  width: 360px;
+}
+
+.pour-text h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.pour-text p {
+  font-size: 18px;
+  max-width: 420px;
+}
+
+/* ================= ABOUT US ================= */
+.about-us {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 120px 8%;
+  background: linear-gradient(135deg, #FF5DA2, #FF9F45, #FFD84D);
+}
+
+.about-text {
+  max-width: 520px;
+}
+
+.about-text h2 {
+  font-size: 52px;
+  margin: 20px 0;
+}
+
+.about-text p {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.about-visual img {
+  width: 360px;
+}
+
+/* ================= FLAVOURS ================= */
+.flavour-section {
+  padding: 120px 6%;
+  background: linear-gradient(135deg, #FFF4D6, #FFE8F0);
+}
+
+.section-title {
+  font-size: 52px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.flavour-scroll {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+}
+
+.flavour-card {
+  min-width: 260px;
+  padding: 30px 20px;
+  border-radius: 30px;
+  text-align: center;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.flavour-card:hover {
+  transform: translateY(-8px);
+}
+
+.flavour-card img {
+  width: 160px;
+  margin-bottom: 20px;
+}
+
+.flavour-card h3 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.flavour-card p {
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+/* flavour colors */
+.flavour-card.citrus { background: #FFF2B3; }
+.flavour-card.berry { background: #FFD6E8; }
+.flavour-card.blood-orange { background: #FFD1B3; }
+.flavour-card.cucumber { background: #DFF5E1; }
+.flavour-card.blackberry { background: #E6D8FF; }
+.flavour-card.mango { background: #FFE4A8; }
+.flavour-card.mint { background: #DFFFF3; }
+.flavour-card.rosemary { background: #FFE6D6; }
+
+/* ================= SUBSCRIBE ================= */
+.subscribe {
+  padding: 120px 8%;
+  text-align: center;
+  background: linear-gradient(135deg, #FF5DA2, #FFD84D);
+}
+
+.subscribe h2 {
+  font-size: 42px;
+  margin-bottom: 16px;
+}
+
+.subscribe p {
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+.subscribe-box input {
+  padding: 14px;
+  width: 260px;
+  border-radius: 25px;
+  border: none;
+  margin-right: 10px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: #111;
+  color: #eee;
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 40px;
+}
+
+.footer-col h4 {
+  margin-bottom: 12px;
+}
+
+.footer-col p {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.badges span {
+  background: rgba(0,0,0,0.1);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.purchase {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.purchase select {
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: none;
+}
+
+.ingredients {
+  padding: 100px 8%;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.ingredients h2 {
+  font-size: 42px;
+  margin-bottom: 40px;
+}
+
+.ingredient-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  font-size: 18px;
+}
+/* ================= FLAVOUR POUR BACKGROUNDS ================= */
+
+.pour-section.citrus {
+  background: linear-gradient(135deg, #FFE066, #FFB703);
+}
+
+.pour-section.berry {
+  background: linear-gradient(135deg, #FF5DA2, #E94B8A);
+}
+
+.pour-section.mango {
+  background: linear-gradient(135deg, #FFD84D, #FF9F45);
+}
+
+.pour-section.orange {
+  background: linear-gradient(135deg, #FF8A4C, #FF5722);
+}
+
+.pour-section.green {
+  background: linear-gradient(135deg, #6BCF9B, #4CAF50);
+}
+/* ================= VISUAL DENSITY BOOST ================= */
+
+.hero::after {
+  content: "";
+  position: absolute;
+  right: -150px;
+  top: 50%;
+  width: 500px;
+  height: 500px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-text,
+.hero-visual {
+  position: relative;
+  z-index: 1;
+}
+.pour-visual img {
+  transform: scale(1.05) translateY(-20px);
+}
+
+.pour-text h2 {
+  font-size: 56px;
+  line-height: 1.1;
+}
+
+.flavour-card {
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+/* ================= FLAVOUR PERSONALITY ================= */
+
+/* BERRY – JUICY, BOLD */
+.hero.berry::before {
+  content: "";
+  position: absolute;
+  left: -200px;
+  bottom: -200px;
+  width: 500px;
+  height: 500px;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+}
+
+.hero.berry .hero-visual img {
+  transform: rotate(-4deg) scale(1.05);
+}
+
+/* CITRUS – SHARP & CLEAN */
+.hero.citrus .hero-visual img {
+  transform: rotate(2deg) scale(1.04);
+}
+
+/* MANGO – TROPICAL */
+.hero.mango::before {
+  content: "";
+  position: absolute;
+  right: -180px;
+  top: -180px;
+  width: 480px;
+  height: 480px;
+  background: rgba(255,255,255,0.18);
+  border-radius: 50%;
+}
+
+.hero.mango .hero-visual img {
+  transform: rotate(5deg) scale(1.06);
+}
+
+/* MINT – COOL */
+.hero.mint .hero-visual img {
+  transform: scale(1.08);
+}
+/* ================= HOMEPAGE DEPTH ================= */
+
+.hero::after {
+  content: "";
+  position: absolute;
+  right: -120px;
+  top: 40%;
+  width: 420px;
+  height: 420px;
+  background: rgba(255,255,255,0.18);
+  border-radius: 50%;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  left: -200px;
+  top: 10%;
+  width: 600px;
+  height: 600px;
+  background: rgba(0,0,0,0.06);
+  border-radius: 50%;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+.hero-visual img {
+  animation: floatCan 6s ease-in-out infinite;
+}
+
+@keyframes floatCan {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+  100% { transform: translateY(0); }
+}
+/* =====================================================
+   BOLD & DRAMATIC MODE – ZERO RUSH
+   ===================================================== */
+
+/* ---------- GLOBAL DRAMA ---------- */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+/* BIG ABSTRACT SHAPES (POSTER FEEL) */
+.hero::before {
+  content: "";
+  position: absolute;
+  left: -220px;
+  top: -180px;
+  width: 700px;
+  height: 700px;
+  background: rgba(0,0,0,0.08);
+  border-radius: 50%;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  right: -200px;
+  bottom: -200px;
+  width: 600px;
+  height: 600px;
+  background: rgba(255,255,255,0.22);
+  border-radius: 50%;
+}
+
+/* KEEP CONTENT ABOVE SHAPES */
+.hero-text,
+.hero-visual {
+  position: relative;
+  z-index: 2;
+}
+
+/* ---------- HERO TEXT = POSTER ---------- */
+
+.hero-text h1 {
+  font-size: 84px;
+  line-height: 0.95;
+  letter-spacing: -1px;
+}
+
+.hero-text p {
+  font-size: 22px;
+  max-width: 420px;
+}
+
+/* ---------- CAN = HERO OBJECT ---------- */
+
+.hero-visual img {
+  transform: rotate(-6deg) scale(1.15);
+  animation: canFloat 6s ease-in-out infinite;
+}
+
+@keyframes canFloat {
+  0% { transform: rotate(-6deg) translateY(0) scale(1.15); }
+  50% { transform: rotate(-6deg) translateY(-18px) scale(1.15); }
+  100% { transform: rotate(-6deg) translateY(0) scale(1.15); }
+}
+
+/* =====================================================
+   FLAVOUR-SPECIFIC DRAMA
+   ===================================================== */
+
+/* BERRY – JUICY & LOUD */
+.hero.berry {
+  background: linear-gradient(135deg, #FF4F9A, #C81D77);
+}
+
+.hero.berry::before {
+  background: rgba(255,255,255,0.18);
+}
+
+.hero.berry .hero-visual img {
+  transform: rotate(-10deg) scale(1.18);
+}
+
+/* CITRUS – SHARP & ELECTRIC */
+.hero.citrus {
+  background: linear-gradient(135deg, #FFE066, #FFB703);
+}
+
+.hero.citrus .hero-visual img {
+  transform: rotate(6deg) scale(1.15);
+}
+
+/* MANGO – HOT & TROPICAL */
+.hero.mango {
+  background: linear-gradient(135deg, #FFD84D, #FF8C42);
+}
+
+.hero.mango .hero-visual img {
+  transform: rotate(12deg) scale(1.2);
+}
+
+/* =====================================================
+   POUR SECTION – NO MORE FLAT BLOCKS
+   ===================================================== */
+
+.pour-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.pour-section::before {
+  content: "";
+  position: absolute;
+  left: -150px;
+  bottom: -150px;
+  width: 500px;
+  height: 500px;
+  background: rgba(0,0,0,0.07);
+  border-radius: 50%;
+}
+
+.pour-visual img {
+  transform: scale(1.1) translateY(-20px);
+}
+
+.pour-text h2 {
+  font-size: 60px;
+  line-height: 1;
+}
+
+/* ================= INGREDIENT STRIP ================= */
+
+.ingredients-strip {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 60px 8%;
+  background: rgba(255,255,255,0.35);
+  backdrop-filter: blur(8px);
+}
+
+.ingredient {
+  padding: 16px 24px;
+  border-radius: 40px;
+  background: #111;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+/* ================= CART PAGE ================= */
+
+.cart-page {
+  min-height: 100vh;
+  padding: 140px 8%;
+  text-align: center;
+}
+
+.cart-page h1 {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.cart-page p {
+  font-size: 22px;
+  margin-bottom: 40px;
+}
+/* ================= MOBILE & DENSITY FIX ================= */
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding-top: 120px;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 56px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+  }
+
+  .hero-visual img {
+    width: 260px;
+    margin-top: 30px;
+  }
+
+  .pour-section,
+  .about-us {
+    flex-direction: column;
+    padding: 80px 6%;
+    text-align: center;
+  }
+
+  .pour-text h2 {
+    font-size: 42px;
+  }
+}
+
+/* VISUAL DENSITY – MORE ABSTRACTS */
+
+.hero::after,
+.hero::before,
+.pour-section::before {
+  filter: blur(2px);
+}
+.price {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 18px 0 26px;
+}
+/* ================= CHECKOUT ================= */
+
+.checkout {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFD43B, #FF6B6B, #845EF7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.checkout-form {
+  background: rgba(255,255,255,0.95);
+  padding: 40px;
+  border-radius: 40px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.checkout-form h3 {
+  margin: 24px 0 12px;
+}
+
+.about-visual img {
+  width: 380px;
+  transform: rotate(-6deg);
+  filter: drop-shadow(0 30px 50px rgba(0,0,0,0.25));
+}
+
+.about-us::after {
+  content: "";
+  position: absolute;
+  right: -150px;
+  bottom: -150px;
+  width: 500px;
+  height: 500px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+}
+/* ================= QUANTITY SELECTOR ================= */
+
+.quantity-box {
+  margin: 20px 0;
+}
+
+.quantity-box label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.qty-controls button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.qty-controls span {
+  font-size: 18px;
+  font-weight: 600;
+}
+/* ================= TOAST ================= */
+
+.toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #111;
+  color: #fff;
+  padding: 16px 22px;
+  border-radius: 30px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  z-index: 9999;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ================= CART PAGE ================= */
+
+.cart-page {
+  padding: 140px 8%;
+  max-width: 900px;
+  margin: auto;
+}
+
+.cart-page h1 {
+  font-size: 52px;
+  margin-bottom: 40px;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 24px 30px;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.cart-item h3 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.cart-item p {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.cart-item .price {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.cart-summary {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* ================= FLAVOUR THEMES ================= */
+
+.hero.citrus {
+  background: linear-gradient(135deg, #FFE066, #FFC300);
+}
+
+.hero.berry {
+  background: linear-gradient(135deg, #FF5DA2, #D63384);
+}
+
+.hero.blackberry {
+  background: linear-gradient(135deg, #7B2CBF, #5A189A);
+}
+
+.hero.orange {
+  background: linear-gradient(135deg, #FF922B, #F76707);
+}
+
+.hero.mango {
+  background: linear-gradient(135deg, #FFD43B, #FAB005);
+}
+
+.hero.green {
+  background: linear-gradient(135deg, #69DB7C, #2F9E44);
+}
+
+.hero.mint {
+  background: linear-gradient(135deg, #63E6BE, #12B886);
+}
+
+.hero.rosemary {
+  background: linear-gradient(135deg, #A9E34B, #74B816);
+}
+/* ================= ABSTRACT SHAPES ================= */
+
+.abstract {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  opacity: 0.25;
+  filter: blur(80px);
+  z-index: 0;
+}
+
+.about-us,
+.pour-section,
+.subscribe {
+  position: relative;
+  overflow: hidden;
+}
+
+/* About abstracts */
+.about-us::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: #ff6b6b;
+  border-radius: 50%;
+  top: -200px;
+  right: -200px;
+  opacity: 0.25;
+}
+
+/* Pour abstract */
+.pour-section::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  background: #ffd43b;
+  border-radius: 50%;
+  bottom: -200px;
+  left: -200px;
+  opacity: 0.25;
+}
+
+/* Subscribe abstract */
+.subscribe::before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  background: #845ef7;
+  border-radius: 50%;
+  top: -240px;
+  left: -240px;
+  opacity: 0.3;
+}
+/* ================= CART POSTCARD ================= */
+
+.cart-item {
+  background: linear-gradient(135deg, #fff, #f8f9fa);
+  border-radius: 28px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.cart-item img {
+  width: 90px;
+  transform: rotate(-8deg);
+}
+
+.cart-item .details {
+  flex: 1;
+}
+
+.cart-item .price {
+  font-size: 22px;
+  font-weight: 700;
+}
+.checkout {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkout > div,
+.checkout-form {
+  margin-top: 80px;
+}
+
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  opacity: 0.35;
+  filter: blur(90px);
+  animation: blobMove 12s infinite alternate;
+}
+
+@keyframes blobMove {
+  from { transform: translate(-40px, -40px); }
+  to { transform: translate(40px, 40px); }
+}
+
+.hero.mango::before { background: #ffd43b; }
+.hero.berry::before { background: #ff5da2; }
+.hero.blackberry::before { background: #7b2cbf; }
+.hero.mint::before { background: #63e6be; }
+.hero.rosemary::before { background: #a9e34b; }
+.profile {
+  position: relative;
+  cursor: pointer;
+}
+
+.profile-menu {
+  position: absolute;
+  right: 0;
+  top: 30px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 14px;
+  display: none;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.profile-menu a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #111;
+}
+
+.profile:hover .profile-menu {
+  display: block;
+}
+/* ================= ORDER SUCCESS ================= */
+
+.success-page {
+  height: 100vh;
+  background: linear-gradient(135deg, #FFD43B, #FF6B6B, #845EF7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+.success-page h1 {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.success-page p {
+  font-size: 22px;
+  margin-bottom: 40px;
+}
+
+/* Confetti effect */
+.confetti::before,
+.confetti::after {
+  content: "🎊 🎉 🎊 🎉 🎊 🎉 🎊";
+  position: absolute;
+  top: 20px;
+  font-size: 28px;
+  animation: fall 6s linear infinite;
+}
+
+@keyframes fall {
+  from { transform: translateY(-40px); }
+  to { transform: translateY(100vh); }
+}
+/* ================= CART QUANTITY ================= */
+
+.cart-qty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.cart-qty button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #111;
+  color: #fff;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-right .icon,
+.nav-right .profile {
+  cursor: pointer;
+}
+.cart-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFD43B, #FF6B6B);
+  padding-top: 120px;
+}
+
+.cart-page h1 {
+  color: #111;
+}
+
+.cart-summary {
+  background: rgba(255,255,255,0.95);
+  padding: 24px 30px;
+  border-radius: 30px;
+}
+/* ================= GLOBAL VISUAL DENSITY ================= */
+
+body {
+  background: #f7f7f7;
+}
+
+section {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Soft grain effect */
+section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(0,0,0,0.03) 1px, transparent 1px);
+  background-size: 4px 4px;
+  pointer-events: none;
+}
+
+/* Floating abstract blobs */
+.abstract-blob {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.35;
+  z-index: 0;
+}
+.profile {
+  position: relative;
+}
+
+.profile-menu {
+  position: absolute;
+  top: 34px;
+  right: 0;
+  background: #fff;
+  padding: 14px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  display: none;
+  min-width: 160px;
+}
+
+.profile-menu a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #111;
+  border-radius: 10px;
+}
+
+.profile-menu a:hover {
+  background: #f1f1f1;
+}
+
+.profile:hover .profile-menu {
+  display: block;
+}
+
+
+.orange-blob {
+  background: #ff922b;
+}
+
+.green-blob {
+  background: #69db7c;
+}
+.blackberry-blob {
+  background: #7b2cbf;
+}
+.mango-blob {
+  background: #ffd43b;
+}
+.mint-blob {
+  background: #63e6be;
+}
+.rosemary-blob {
+  background: #a9e34b;
+}
+.citrus-blob {
+  background: #ffe066;
+}
+.berry-blob {
+  background: #ff5da2;
+}
+/* ===== CHECKOUT PAGE ===== */
+
+.checkout-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffcf4d, #ff6f91, #845ec2);
+}
+
+.checkout-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 20px;
+}
+
+.checkout-card {
+  background: rgba(255,255,255,0.96);
+  border-radius: 32px;
+  padding: 40px 36px;
+  width: 100%;
+  max-width: 460px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.25);
+}
+
+.checkout-card h1 {
+  font-size: 36px;
+  margin-bottom: 24px;
+}
+
+.checkout-section {
+  margin-bottom: 28px;
+}
+
+.checkout-section label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.checkout-section input,
+.checkout-section textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.checkout-section textarea {
+  resize: none;
+  height: 80px;
+}
+
+.checkout-section h3 {
+  margin-bottom: 12px;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.place-order {
+  width: 100%;
+  margin-top: 10px;
+  padding: 16px;
+  font-size: 16px;
+  border-radius: 30px;
+}
